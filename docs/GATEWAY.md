@@ -228,7 +228,7 @@ JSON schema, which is the most useful error message in the entire platform. It c
 
 **Two values, and neither is A2A.**
 
-This matters for anything built the way the Fortified Enterprise Fleet track describes.
+This matters for any fleet of agents that talk to each other through ADK.
 ADK's own inter-agent transport is A2A: `RemoteA2aAgent` on the calling side, `to_a2a()`
 on the serving side, agent cards at `/.well-known/`. That is the documented way to build a
 fleet where agents delegate to each other over the network.

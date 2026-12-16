@@ -82,8 +82,8 @@ failed and when.
 
 It is world-readable and append-only, so it is evidence rather than a log I could edit later.
 
-**It is not OpenTelemetry.** The Fleet track asks for OpenTelemetry-compliant audit logs and
-reasoning-chain traces under Telemetry, and this is a durable audit trail rather than an
+**It is not OpenTelemetry.** An enterprise fleet would want OpenTelemetry-compliant audit logs and
+reasoning-chain traces, and this is a durable audit trail rather than an
 instrumented one. Wiring the control plane's spans into Cloud Trace is genuinely small work
 and it is the next thing on the list, but it is not done, and a claim you cannot grep for is
 worth less than nothing on a project about checkable claims.
